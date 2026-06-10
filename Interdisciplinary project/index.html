@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology in Lloa</title>
+    <style>
+        /* Estilos Generales y Paleta de Colores Naturales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e4620, #38703b);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Estructura de las Secciones */
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-3px);
+        }
+
+        h2 {
+            color: #275929;
+            border-bottom: 3px solid #8ebd90;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+            font-size: 1.05rem;
+            color: #4a4a4a;
+        }
+
+        /* Diseño de Bloques con Imágenes (Layout Flexbox) */
+        .content-grid {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .content-grid.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .text-side {
+            flex: 1;
+        }
+
+        .image-side {
+            flex: 1;
+            text-align: center;
+        }
+
+        .image-side img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            object-fit: cover;
+            max-height: 300px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e4620;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+
+        /* Adaptabilidad para Celulares (Responsivo) */
+        @media (max-width: 768px) {
+            .content-grid, .content-grid.reverse {
+                flex-direction: column;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Application of Technology in Daily Activities in Lloa</h1>
+        <p>Balancing Rural Traditions and Digital Innovation</p>
+    </header>
+
+    <div class="container">
+
+        <!-- INTRODUCCIÓN -->
+        <section>
+            <h2>Introduction</h2>
+            <p>Technology has transformed the way people live, work, and communicate around the world. Although Lloa is known for its natural landscapes, agricultural activities, and rural environment, technology has become increasingly important in the daily lives of its residents.</p>
+            <p>During our visit to Lloa, it was possible to observe how digital tools and modern equipment support education, agriculture, tourism, communication, and local businesses. Technology is helping the community become more connected, productive, and prepared for future challenges while maintaining its cultural identity.</p>
+        </section>
+
+        <!-- EDUCACIÓN (Imagen de la niña estudiando) -->
+        <section>
+            <h2>Technology in Education</h2>
+            <div class="content-grid">
+                <div class="text-side">
+                    <p>Education is another area where technology has had a positive impact in Lloa. Schools increasingly incorporate computers, projectors, educational software, and internet resources into classroom activities. These tools make learning more interactive and encourage students to develop digital skills that will be valuable throughout their lives.</p>
+                    <p>Students can access online information, conduct research, create presentations, and collaborate with classmates using digital platforms. Technology allows learners to explore topics beyond traditional textbooks and helps them become more independent in the learning process.</p>
+                    <p>Teachers also benefit from technology because they can access educational materials, prepare dynamic lessons, and communicate more effectively with students and parents. As a result, the learning experience becomes more engaging and meaningful.</p>
+                </div>
+                <div class="image-side">
+                    <img src="https://imagenes.primicias.ec/files/image_480_270/uploads/2025/07/24/6882c39bd37b8.jpeg" width="350px" alt="Students using technology in Lloa">
+                </div>
+            </div>
+        </section>
+
+        <!-- AGRICULTURA (Imagen del agricultor) -->
+        <section>
+            <h2>Technology and Agriculture</h2>
+            <div class="content-grid reverse">
+                <div class="text-side">
+                    <p>Agriculture continues to be one of the main economic activities in Lloa. Farmers face challenges such as changing weather conditions, transportation difficulties, and the need to improve crop production. Technology helps address these challenges in several ways.</p>
+                    <p>Many farmers use smartphones to check weather forecasts before planting or harvesting crops. This information allows them to make better decisions and reduce losses caused by unexpected weather changes. In addition, some producers use modern irrigation systems that distribute water more efficiently, helping to conserve natural resources while improving crop quality.</p>
+                    <p>Technology also facilitates communication between farmers, suppliers, and customers. Through mobile applications and social media, producers can advertise their products, compare prices, and find new markets. These technological tools contribute to improving productivity and increasing family income.</p>
+                </div>
+                <div class="image-side">
+                    <img src="https://pbs.twimg.com/media/EREFXxbW4AE82bp.jpg" width="350px" alt="Agriculture and modern techniques in Lloa">
+                </div>
+            </div>
+        </section>
+
+        <!-- NEGOCIOS Y TURISMO (Imagen del afiche de turismo en Lloa) -->
+        <section>
+            <h2>Technology, Local Businesses, and Tourism</h2>
+            <div class="content-grid">
+                <div class="text-side">
+                    <p>Small businesses in Lloa have discovered that technology is a powerful tool for growth. Many local entrepreneurs use social media platforms to promote restaurants, tourist attractions, handicrafts, and other services. Through photos, videos, and online advertisements, businesses can reach a larger audience than through traditional methods alone.</p>
+                    <p>Social networks help business owners interact directly with customers, answer questions, and share information about special events or promotions. This digital presence increases visibility and attracts visitors from Quito and other regions. Technology also simplifies administrative tasks such as managing orders, recording sales, and communicating with suppliers.</p>
+                    <p>Lloa is surrounded by beautiful natural scenery, making tourism an important activity in the area. Tourists often use digital maps, travel applications, and social media to discover places of interest before visiting. Local tourism operators can publish information online about hiking routes, cultural events, restaurants, and recreational activities. As a result, more people become aware of the attractions that Lloa has to offer.</p>
+                </div>
+                <div class="image-side">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpu_xWGzJb2TzWPCSMsh8qJnMUerU6_GM97lrFuhqkrH_9Tb2x5ixFxTyK&s=10" width="350px" alt="Tourism promotion in Lloa">
+                </div>        
+            </div>
+        </section>
+
+        <!-- COMUNICACIÓN Y VIDA DIARIA -->
+        <section>
+            <h2>Technology in Communication and Daily Life</h2>
+            <p>Communication has become faster and more efficient thanks to technology. Mobile phones, messaging applications, and internet services allow residents to stay connected with relatives, friends, and coworkers. These tools are especially useful when coordinating activities, sharing information, or responding to emergencies.</p>
+            <p>Technology is also used for everyday tasks such as online banking, educational research, accessing government services, and obtaining news. These digital resources save time and provide convenient access to important information. The integration of technology into daily life demonstrates how digital innovation can improve efficiency while supporting community development.</p>
+        </section>
+
+        <!-- CONCLUSIÓN -->
+        <section>
+            <h2>Conclusion</h2>
+            <p>Technology has become an essential part of daily activities in Lloa. It supports agricultural production, improves educational opportunities, strengthens local businesses, promotes tourism, and facilitates communication. Although Lloa maintains its rural character and traditions, technology has opened new possibilities for growth and development.</p>
+            <p>The responsible use of technological tools can continue to improve the quality of life for residents while helping the community adapt to the demands of a modern and interconnected world. Lloa serves as an example of how technology can contribute positively to rural development without losing the values and identity that make the community unique.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Educational Project - The Impact of Technology in Lloa</p>
+    </footer>
+
+</body>
+</html>
